@@ -39,10 +39,6 @@ My interests include AI/ML, cloud infrastructure, API design, backend systems, a
   <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%">
 </picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Acharaya&theme=dark&show_icons=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acharaya&theme=dark&layout=compact" height="160" />
-</p>
 
 ## 🏆 GitHub Trophies
 
