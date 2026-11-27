@@ -49,3 +49,9 @@ My interests include AI/ML, cloud infrastructure, API design, backend systems, a
 ![](https://github-profile-trophy.vercel.app/?username=Acharaya&theme=radical&margin-w=4)
 
 ---
+
+<h3 align="left">🌟 Top Followers</h3>
+
+<!--START_SECTION:top-followers-->
+
+<!--END_SECTION:top-followers-->
