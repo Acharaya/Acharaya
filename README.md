@@ -49,5 +49,22 @@ My interests include AI/ML, cloud infrastructure, API design, backend systems, a
 <h3 align="left">🌟 Top Followers</h3>
 
 <!--START_SECTION:top-followers-->
-
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/shvmpk">
+        <img src="https://avatars2.githubusercontent.com/u/66107248" width="100px;" alt="shvmpk"/>
+      </a>
+      <br />
+      <a href="https://github.com/shvmpk">Shivam Prakash</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/papun002">
+        <img src="https://avatars2.githubusercontent.com/u/105841722" width="100px;" alt="papun002"/>
+      </a>
+      <br />
+      <a href="https://github.com/papun002">Rohit Kumar Rana</a>
+    </td>
+  </tr>
+</table>
 <!--END_SECTION:top-followers-->
