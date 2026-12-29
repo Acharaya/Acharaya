@@ -56,7 +56,7 @@ My interests include AI/ML, cloud infrastructure, API design, backend systems, a
         <img src="https://avatars2.githubusercontent.com/u/66107248" width="100px;" alt="shvmpk"/>
       </a>
       <br />
-      <a href="https://github.com/shvmpk">Shivam Prakash</a>
+      <a href="https://github.com/shvmpk">Shivam</a>
     </td>
     <td align="center">
       <a href="https://github.com/papun002">
